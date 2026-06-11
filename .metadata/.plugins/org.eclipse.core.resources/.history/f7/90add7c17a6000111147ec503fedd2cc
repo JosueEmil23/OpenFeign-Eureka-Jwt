@@ -1,0 +1,5 @@
+package com.cibertec.pedidoservice.config;
+
+public class SecurityConfig {
+
+}

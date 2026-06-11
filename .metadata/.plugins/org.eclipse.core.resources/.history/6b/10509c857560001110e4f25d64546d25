@@ -1,0 +1,5 @@
+package com.cibertec.authservice.service;
+
+public class AuthService {
+
+}

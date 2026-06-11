@@ -1,0 +1,9 @@
+package com.cibertec.authservice.dto;
+
+public record RegisterRequest(
+		
+		String nombre,
+		String username,
+		String password
+) {
+}

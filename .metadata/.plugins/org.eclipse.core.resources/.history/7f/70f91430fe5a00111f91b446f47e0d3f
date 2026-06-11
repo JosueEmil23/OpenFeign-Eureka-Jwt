@@ -1,0 +1,5 @@
+package com.cibertec.pedidoservice.producer;
+
+public class PedidoProducer {
+
+}

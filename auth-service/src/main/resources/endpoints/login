@@ -1,0 +1,6 @@
+curl --location 'http://localhost:8087/api/auth/login' \
+--header 'Content-Type: application/json' \
+--data '{
+  "username": "admin",
+  "password": "123456"
+}'

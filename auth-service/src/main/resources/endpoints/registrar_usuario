@@ -1,0 +1,7 @@
+curl --location 'http://localhost:8087/api/auth/register' \
+--header 'Content-Type: application/json' \
+--data '{
+  "nombre": "Mauro",
+  "username": "admin",
+  "password": "123456"
+}'

@@ -1,0 +1,14 @@
+package com.cibertec.authservice.dto;
+
+import lombok.Getter;
+import lombok.Setter;
+
+@Getter
+@Setter
+public record RegisterRequest(
+		
+		String nombre,
+		String username,
+		String password
+) {
+}

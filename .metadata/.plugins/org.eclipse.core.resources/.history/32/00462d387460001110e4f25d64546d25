@@ -1,0 +1,5 @@
+package com.cibertec.authservice.repository;
+
+public interface EmpleadoRepository {
+
+}

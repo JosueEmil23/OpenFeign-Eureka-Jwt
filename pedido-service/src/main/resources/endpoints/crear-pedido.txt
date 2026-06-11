@@ -1,0 +1,7 @@
+curl --location 'http://localhost:8086/api/pedidos' \
+--header 'Content-Type: application/json' \
+--data '{
+  "productoId": 1,
+  "cantidad": 2
+}'
+

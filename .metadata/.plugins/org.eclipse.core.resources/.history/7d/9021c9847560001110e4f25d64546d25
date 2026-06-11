@@ -1,0 +1,5 @@
+package com.cibertec.authservice.security;
+
+public class JwtService {
+
+}

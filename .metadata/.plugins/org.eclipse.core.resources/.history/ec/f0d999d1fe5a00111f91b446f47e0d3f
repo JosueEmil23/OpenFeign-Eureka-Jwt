@@ -1,0 +1,5 @@
+package com.cibertec.productoservice.consumer;
+
+public class PedidoConsumer {
+
+}

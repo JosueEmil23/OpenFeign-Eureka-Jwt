@@ -1,0 +1,5 @@
+package com.cibertec.authservice.controller;
+
+public class AuthController {
+
+}
